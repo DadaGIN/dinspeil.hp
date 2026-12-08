@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>免責事項 - Din SpeiL</title>
+  <!-- 🎨 トップページと同じCSSを読み込みます -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ヘッダーエリア -->
+  <header>
+      <div class="site-title">
+    <img src="GIN mark 369 550-550.png" alt="霊能者GINのアイコン" style="width:85px; height:85px; border-radius:20%; margin-right:15px;">
+    <h1>霊能者GIN(銀)<br/>Din SpeiL</h1>
+     </div>
+    
+    <!-- スマホ用メニューボタン -->
+    <button class="menu-toggle" id="menuToggle">
+      <div class="hamburger-lines">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </button>
+
+    <!-- ナビゲーションメニュー -->
+    <nav class="main-menu" id="mainMenu">
+      <ul>
+        <li><a href="index.html">TOP</a></li>
+        <li><a href="about.html">考え / 姿勢</a></li>
+        <li><a href="flow.html">ご相談への流れ</a></li>
+        <li><a href="price.html">料金 / ご相談内容</a></li>        
+        <li><a href="contact.html" class="active" target="_blank" rel="noopener noreferrer">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="content">
+    <h1>免責事項</h1>
+    
+    <h3>1. 情報の正確性について</h3>
+    <p>当サイトに掲載されている情報やコンテンツについて、可能な限り正確な情報を掲載するよう努めておりますが、必ずしもその正確性・妥当性・安全性を保証するものではありません。予告なしに内容を変更・削除することがあります。</p>
+
+    <h3>2. アドバイスおよび精神的ケアについて</h3>
+    <p>当方が提供するスピリチュアルなアドバイスやカウンセリングは、お悩みに寄り添い、異なる視点や糸口を提案し精神的な不安を解消するためのものです。これらは医療行為、法律相談、あるいは特定の成果を絶対的に保証するものではありません。医師の治療に対する判断や助言は行いませんので、精神的な不調等で通院中の方は必ず事前にお知らせください。</p>
+    <p>また、対応にあたりカードやパワーストーン等のツールは使用せず、終了後に物品販売やお祓い・祈祷等を強制的に勧めることも一切ございません。あらゆる宗教や他者（師匠・弟子等）との関係も一切ございませんので、最終的なご判断や選択は、ご自身の責任において行っていただきますようお願い致します。</p>
+    
+    <h3>3. ご相談の非対応事項および返金について</h3>
+    <p>ギャンブル・公共くじに関するご相談、他人への迷惑行為、違法薬物、犯罪に関わる内容には一切対応いたしません。また、サービスの性質上、必ずしもご相談者様の望まれる結果にならない場合もございますが、原則として相談後の返品や料金の返還はいたしかねますのであらかじめご了承ください（当方の事情により対応できなかった場合などは、お問い合わせにて個別に対応いたします）。</p>
+    
+    <h3>4. 損害等の責任について</h3>
+    <p>当サイトの利用時のトラブル、または当方の提供する情報・アドバイス等によって生じた何らかの損失や損害に関しまして、いかなる場合においても当方は一切の責任を負いかねますのであらかじめご了承ください。また、ご相談者様ご本人のみならず、第三者からの損害賠償請求や苦情等に対しても、当方は一切の補償を行いません。</p>
+
+    <h3>5. 外部リンクについて</h3>
+    <p>当サイトからリンクやバナーなどによって他のサイトに移動された場合、移動先サイトで提供される情報、サービス等について一切の責任を負いません。</p>
+    
+    <h3>6. 著作権について</h3>
+    <p>当サイトおよび関連する運営サイト内に掲載されているコンテンツ（文章・情報・資料・画像等）の著作権は、すべて「Din SpeiL」に帰属します。法的に認められる引用の範囲を超えた無断での複製、転用、販売などの二次利用は固くお断りいたします。二次利用をご希望の場合は、必ず事前にお問い合わせください。<br/>
+なお、当サイトからリンクしている外部サイトのコンテンツに関する権利は、それぞれの情報オーナーに帰属し、当方が責任を負うものではありません。</p>
+  </main>
+
+  <!-- フッターエリア -->
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="disclaimer.html">免責事項</a>
+      <a href="contact.html">お問合せ</a>
+    </div>
+    <div class="copyright">
+      Copyright© <span id="currentYear"></span> Din SpeiL All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- 🛠️ JavaScript -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mainMenu = document.getElementById('mainMenu');
+
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('open');
+      mainMenu.classList.toggle('open');
+    });
+
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

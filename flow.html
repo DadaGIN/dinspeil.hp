@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ご相談への流れ - Din SpeiL</title>
+  <!-- 🎨 トップページと同じCSSを読み込みます -->
+  <link rel="stylesheet" href="style.css">
+  <!-- 
+    💡 黄色みを一切排除した、シャドウシルバーと静寂なダークトーンのスタイルです。
+  -->
+  <style>
+    /* ページ全体のダーク化 */
+    body {
+      background-color: #16181a; /* 少し青み・冷たさのある黒 */
+      color: #d1d5db; /* やわらかい白 */
+    }
+    .content h1 {
+      color: #ffffff;
+      border-bottom: 2px solid #a0a5aa; /* 静寂なシャドウシルバー */
+      padding-bottom: 10px;
+    }
+    .content h2 {
+      color: #a0a5aa; /* セクションタイトルをシルバーに */
+      margin-top: 30px;
+      margin-bottom: 15px;
+    }
+    .lead-text {
+      color: #9ca3af;
+    }
+    
+    /* カテゴリ枠を冷たさのあるダークグレーに */
+    .category-box {
+      border: 1px solid #2d3139;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 6px;
+      background-color: #1f2226; 
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+    .category-box h2 {
+      color: #a0a5aa;
+      border-left: 4px solid #a0a5aa;
+      padding-left: 10px;
+      margin-top: 0;
+    }
+    .category-box h3 {
+      color: #ffffff;
+      border-bottom: 1px solid #2d3139;
+      padding-bottom: 5px;
+      margin-top: 25px;
+    }
+
+    /* フローチャート風の番号つきリスト */
+    .flow-steps {
+      list-style: none;
+      padding: 0;
+      margin: 20px 0;
+    }
+    .flow-step-item {
+      background: #16181a;
+      border: 1px solid #2d3139;
+      border-radius: 6px;
+      padding: 15px;
+      margin-bottom: 15px;
+      position: relative;
+    }
+    .flow-step-item .step-number {
+      font-size: 0.85em;
+      color: #a0a5aa;
+      font-weight: bold;
+      text-transform: uppercase;
+      display: block;
+      margin-bottom: 5px;
+    }
+    .flow-step-item h4 {
+      color: #ffffff;
+      margin: 0 0 10px 0;
+      font-size: 1.1em;
+    }
+    
+    /* 特別対応用メッセージ枠 */
+    .special-box {
+      border: 1px solid #2d3139;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 6px;
+      background-color: #1b1d21;
+      border-left: 4px solid #a0a5aa; 
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ヘッダーエリア -->
+  <header>
+     <div class="site-title">
+    <img src="GIN mark 369 550-550.png" alt="霊能者GINのアイコン" style="width:85px; height:85px; border-radius:20%; margin-right:15px;">
+    <h1>霊能者GIN(銀)<br/>Din SpeiL</h1>
+     </div>
+    
+    <!-- スマホ用メニューボタン -->
+    <button class="menu-toggle" id="menuToggle">
+      <div class="hamburger-lines">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </button>
+
+    <!-- ナビゲーションメニュー -->
+    <nav class="main-menu" id="mainMenu">
+      <ul>
+        <li><a href="index.html">TOP</a></li>
+        <li><a href="about.html">考え / 姿勢</a></li>
+        <li><a href="flow.html" class="active">ご相談への流れ</a></li>
+        <li><a href="price.html">料金 / ご相談内容</a></li>
+        <li><a href="contact.html" class="active" target="_blank" rel="noopener noreferrer">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="content">
+    <h1>ご相談への流れ</h1>
+    <p class="lead-text">ご相談を検討するにあたって、余計な気苦労や迷いがあっては本末転倒です。「どう連絡すればよいか」「何を伝えればよいか」など、最初は分からないことばかりで不安になると思います。初めての方でも安心して一歩を踏み出せるよう、受付からご相談当日までの基本的な流れをご確認いただき、少しでもお気持ちの負担を軽くしていただければ幸いです。</p>
+    
+    <!-- 枠囲み：大まかな流れ -->
+    <section class="category-box">
+      <h2>ご相談からお支払いまでの基本的な流れ</h2>
+      <p>LINE公式アカウントの登録　もしくはGoogleお問い合わせフォームよりご一報ください。ご相談が実行されるまでは料金は一切発生いたしません。</p>
+      
+      <ol class="flow-steps">
+        <li class="flow-step-item">
+          <span class="step-number">Step 01</span>
+          <h4>お問合せ</h4>
+          <p><a href="contact.html" class="inline-btn">お問い合わせ / ご予約 ページ</a>　よりお問い合わせください。行動を起こしたその瞬間から、頭の中でお悩みが整理され始める大切な時間となります。どのような書き方でも構いませんので、現在の状況などをお聞かせください。</p>
+        </li>
+        <li class="flow-step-item">
+          <span class="step-number">Step 02</span>
+          <h4>お見積り・内容確認</h4>
+          <p>お送りいただいた内容を当方で拝見し、カウンセリングが可能な事象であるかを見極めた上で、正式な料金のお見積りをご返信いたします。誤解のないようこの段階で状況の確認をさせていただくこともございますが、基本的には事前に詳細をお聞きすることはありません。当日その場で思いついたことでも結構ですので、どうぞご安心ください。料金の目安については、ご相談内容 / 料金 ページもあわせてご参照ください。<br/>※お送りいただいた内容を当方で吟味した結果、当方での対応外やご返信が不要と判断した場合は、お返事を控えさせていただくこともございますのであらかじめご了承ください。</p>
+        </li>
+        <li class="flow-step-item">
+          <span class="step-number">Step 03</span>
+          <h4>ご検討とご依頼確定</h4>
+          <p>お見積り内容にご納得いただけて、問題がないようでしたら、正式なご依頼の確定となります。もちろん、内容やタイミングが合わず「今回は見送る」とお断りいただいても全く問題ありません。お気になさらずご判断ください。なお、お問合せいただいた内容は大切な個人情報として厳重に管理し、ご依頼に至らなかった場合でも守秘義務に基づき一切口外いたしません。どうぞご理解・ご安心ください。</p>
+        </li>
+        <li class="flow-step-item">
+          <span class="step-number">Step 04</span>
+          <h4>ご相談の対応（当日）</h4>
+          <p>確定した方法（TV電話・対面・メールまたはLINE）にてご相談をお受けいたします。
+確定した方法（TV電話・対面・メールまたはLINE）にてご相談をお受けいたします。TV電話（LINE / Zoom ※1 など）や対面の場合は、事前のお問合せ内容に限らず、その場で思いついたことや気になったことも時間内であればすべてお聞きください。限られたお時間を有効にお使いいただくため、あらかじめ質問事項をメモなどに書き留めておかれることをおすすめいたします。なお、ご相談に関係する人物などのお写真を拝見したい旨をお知らせする場合がございますので、あらかじめご留意ください。<br/>※1 Zoomは現在検討段階です。あらかじめご了承ください。
+</p>
+        </li>
+        <li class="flow-step-item">
+          <span class="step-number">Step 05</span>
+          <h4>お支払い（ご相談完了後）</h4>
+          <p>当方では、すべてのご相談が完了した後にお支払いいただく「後払い制」をとっております。
+ご相談終了後、数日以内のお支払いをお願いしておりますが、ご都合により難しい場合は、事前にお支払い可能な時期（期間）をお知らせいただければ柔軟に対応いたします。
+お支払い方法は、銀行振込、または対面でのご相談時に現金にて承っております。
+
+</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 枠囲み：対応方法の補足 -->
+    <section class="category-box">
+      <h2>選べる3つの対応方法</h2>
+      
+      <h3>■ TV電話（LINE / Zoom ※1 など）</h3>
+      <p>インターネット環境があればどこからでもお話しいただけます。現在最も多く選ばれている方法で、実際に対面でお会いするのとほとんど遜色なくご相談が進められます。</p>
+
+      <h3>■ 対面カウンセリング</h3>
+      <p>バンコク現地にて直接お会いしてお話しを伺います。他人に話を聞かれたくないといったプライバシー面を考慮し、ご自宅やお話ししやすいカフェなど、場所を調整して決定いたします。</p>
+
+      <h3>■ メール相談・専門霊視</h3>
+      <p>ご依頼確定後にお写真等を送付いただき鑑定いたします。お返事には2週間程度のお時間を頂戴しております（短縮できるよう努めておりますが、目安としてご了承ください）。
+文字での表現となるため誤解のないよう誠実にお答えいたします。なお、ご相談内容の件数カウントとなるため他の方法より割高になります。鑑定結果へのご質問も承りますが、当初のご依頼内容から逸れるご質問にはお答えできかねます（ご希望の場合は別途追加料金が必要となります）。</p>
+    </section>
+
+    <!-- 枠囲み：特別対応について -->
+    <section class="special-box">
+      <h2>時間の都合や、特別なご事情がある方へ<br/>（特別対応について）</h2>
+      <p>ご相談に関しての時間やタイミングが合わない場合でも可能な限り調整いたします。不安を感じる必要はありません。また生活上の理由等で費用面の心配がある場合や、対応時のご希望の配慮なども事前にご相談ください。内容を確認の上、対応を検討いたします。お問合せ時はご用件とあわせてその旨をお書き添えください。</p>
+    </section>
+  </main>
+
+  <!-- フッターエリア -->
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="disclaimer.html">免責事項</a>
+      <a href="contact.html">お問合せ</a>
+    </div>
+    <div class="copyright">
+      Copyright© <span id="currentYear"></span> Din SpeiL All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- 🛠️ JavaScript -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mainMenu = document.getElementById('mainMenu');
+
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('open');
+      mainMenu.classList.toggle('open');
+    });
+
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

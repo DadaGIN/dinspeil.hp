@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy policy - Din SpeiL</title>
+  <!-- 🎨 トップページと同じCSSを読み込みます -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ヘッダーエリア -->
+  <header>
+      <div class="site-title">
+    <img src="GIN mark 369 550-550.png" alt="霊能者GINのアイコン" style="width:85px; height:85px; border-radius:20%; margin-right:15px;">
+    <h1>霊能者GIN(銀)<br/>Din SpeiL</h1>
+     </div>
+    
+    <!-- スマホ用メニューボタン -->
+    <button class="menu-toggle" id="menuToggle">
+      <div class="hamburger-lines">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </button>
+
+    <!-- ナビゲーションメニュー -->
+    <nav class="main-menu" id="mainMenu">
+      <ul>
+        <li><a href="index.html">TOP</a></li>
+        <li><a href="about.html">考え / 姿勢</a></li>
+        <li><a href="flow.html">ご相談への流れ</a></li>
+        <li><a href="price.html">料金 / ご相談内容</a></li>
+        <li><a href="contact.html" class="active" target="_blank" rel="noopener noreferrer">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="content">
+    <h1>Privacy policy</h1>
+    
+    <p>Din SpeiL（以下、「当方」といいます。）は、お客様の個人情報の保護を最も重要な責務の一つと認識し、以下の通りプライバシーポリシーを定めます。</p>
+
+    <h3>1. 個人情報の収集・利用目的</h3>
+    <p>当方は、ご相談・お問合せにあたって、お名前、生年月日、メールアドレス、LINE等のSNSアカウント情報、ご相談内容などの個人情報を収集する場合がございます。これらの情報は、ご相談への対応、ご予約の管理、およびご連絡の目的にのみ利用し、他の目的には一切利用いたしません。</p>
+
+    <h3>2. 個人情報の厳重管理</h3>
+    <p>ご相談内容やお預かりした個人情報は、秘密厳守を徹底し、不正アクセスや紛失・漏洩などが起きないよう安全かつ厳重に管理いたします。</p>
+
+    <h3>3. 第三者への開示・提供の禁止</h3>
+    <p>当方は、以下の場合を除き、ご本人の同意を得ることなく個人情報を第三者に開示・提供いたしません。<br/>
+・法令に基づき開示することが必要である場合<br/>
+・人の生命、身体または財産の保護のために必要がある場合であって、ご本人の同意を得ることが困難であるとき</p>
+
+    <h3>4. 個人情報の開示・訂正・削除について</h3>
+    <p>ご本人から個人情報の開示、訂正、追加、削除、利用停止のご希望があった場合には、ご本人であることを確認させていただいた上、速やかに対応いたします。</p>
+
+    <h3>5. Cookie（クッキー）およびアクセス解析について</h3>
+    <p>当サイトでは、利用者の利便性向上やサイトの利用状況把握のためにCookieおよびアクセス解析ツールを使用しています。これにより収集されるデータは匿名であり、個人を特定するものではありません。ブラウザの設定によりCookieの受け入れを拒否することも可能ですが、一部の表示が崩れる場合があります。</p>
+
+    <h3>6. プライバシーポリシーの変更について</h3>
+    <p>当方は、法令の改正や必要に応じて本ポリシーの内容を適宜見直し、予告なく変更する場合がございます。変更後のプライバシーポリシーは、当サイトに掲載された時点より効力を生じるものとします。</p>
+  </main>
+
+  <!-- フッターエリア -->
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="disclaimer.html">免責事項</a>
+      <a href="contact.html">お問合せ</a>
+    </div>
+    <div class="copyright">
+      Copyright© <span id="currentYear"></span> Din SpeiL All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- 🛠️ JavaScript -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mainMenu = document.getElementById('mainMenu');
+
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('open');
+      mainMenu.classList.toggle('open');
+    });
+
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プロフィール - Din SpeiL</title>
+  <!-- 🎨 トップページと同じCSSを読み込みます -->
+  <link rel="stylesheet" href="style.css">
+  <!-- 
+    💡 黄色みを一切排除した、シャドウシルバーと静寂なダークトーンのスタイルです。
+  -->
+  <style>
+    /* ページ全体のダーク化 */
+    body {
+      background-color: #16181a;
+      color: #d1d5db;
+    }
+    .content h1 {
+      color: #ffffff;
+      border-bottom: 2px solid #a0a5aa; /* 静寂なシャドウシルバー */
+      padding-bottom: 10px;
+    }
+    .content h2 {
+      color: #a0a5aa; /* セクションタイトルをシルバーに */
+      margin-top: 30px;
+      margin-bottom: 15px;
+    }
+    .lead-text {
+      color: #9ca3af;
+    }
+    
+    /* カテゴリ枠を冷たさのあるダークグレーに */
+    .category-box {
+      border: 1px solid #2d3139;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 6px;
+      background-color: #1f2226; 
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+    .category-box h3 {
+      color: #ffffff;
+      border-bottom: 1px solid #2d3139;
+      padding-bottom: 5px;
+      margin-top: 20px;
+    }
+    .category-box h3:first-of-type {
+      margin-top: 0;
+    }
+
+    /* エピソード用の箇条書き装飾 */
+    .episode-list {
+      list-style: none;
+      padding: 0;
+      margin: 15px 0 0 0;
+    }
+    .episode-item {
+      background-color: #16181a;
+      border: 1px solid #2d3139;
+      padding: 15px;
+      margin-bottom: 12px;
+      border-radius: 4px;
+    }
+    .episode-item strong {
+      color: #ffffff;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    /* 締めのメッセージ枠 */
+    .special-box {
+      border: 1px solid #2d3139;
+      padding: 20px;
+      margin-bottom: 25px;
+      border-radius: 6px;
+      background-color: #1b1d21;
+      border-left: 4px solid #a0a5aa; 
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ヘッダーエリア -->
+  <header>
+      <div class="site-title">
+    <img src="GIN mark 369 550-550.png" alt="霊能者GINのアイコン" style="width:85px; height:85px; border-radius:20%; margin-right:15px;">
+    <h1>霊能者GIN(銀)<br/>Din SpeiL</h1>
+     </div>
+    
+    <!-- スマホ用メニューボタン -->
+    <button class="menu-toggle" id="menuToggle">
+      <div class="hamburger-lines">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </button>
+
+    <!-- ナビゲーションメニュー -->
+    <nav class="main-menu" id="mainMenu">
+      <ul>
+        <li><a href="index.html">TOP</a></li>
+        <li><a href="about.html">考え / 姿勢</a></li>
+        <li><a href="flow.html">ご相談への流れ</a></li>
+        <li><a href="price.html">料金 / ご相談内容</a></li>
+        <li><a href="contact.html" class="active" target="_blank" rel="noopener noreferrer">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="content">
+    <h1>プロフィール</h1>
+    <p class="lead-text">霊能者ＧＩＮ（銀）としての歩みと、これまでに身に起きた不思議な事象について簡単にご紹介いたします。</p>
+    
+    <!-- 活動について -->
+    <section class="category-box">
+      <h2>活動名「GIN（銀）」の由来</h2>
+      <p>年を追うごとに渋く燻（いぶ）されていく感覚や、傷も曇りも経験によって自分だけの色として磨かれ輝くという「金属の銀（シルバー）の変化」に、自身の希望やイメージを重ねて名乗っています。読み方はギンでもジンでもお任せいたします。</p>
+      <p style="margin-top: 10px;">現在は主にLINE通話などのリモート相談を中心に、秘匿性を重視した現地（バンコク）での対面カウンセリングにも対応しています。</p>
+    </section>
+
+    <!-- 霊能者としてのスタート -->
+    <section class="category-box">
+      <h2>能力のルーツと自覚のきっかけ</h2>
+      
+      <h3>■ 他人を読む力の特化</h3>
+      <p>幼少期の過酷ないじめの経験から、生き抜くために「他人の性質や感情を鋭く読む力」が異様に長けました。「なぜそこまで分かるのか」という周囲の驚きに対し、当時は体感的なもので理由が分かりませんでしたが、年齢を重ねるごとにそれが霊能の基盤であると理解するようになりました。</p>
+
+      <h3>■ 霊能者としてのスタート</h3>
+      <p>社会人になり、ある集まりで霊能者の方と同席した際、結果として互いの能力を競い合うような状態になりました。その場でのアドバイスの深さや桁違いの霊視差が口コミで広がり、数多くの相談が舞い込むようになったことが、本格的な活動の始まりです。</p>
+
+      <h3>■ 対価（御代）をいただく理由</h3>
+      <p>人間関係、恋愛、ビジネス、霊障など多岐にわたる深刻なご相談に向き合う中で、アドバイスに対する守秘義務や責任の重さを痛感しました。同時に、私や他人に依存せず、ご自身の判断能力で未来を切り開く手助けをするという「相談者との適切な距離感（バランス）」を保つため、現在の対価をいただくスタイルを確立いたしました。</p>
+    </section>
+
+    <!-- 不思議な体験談の要約 -->
+    <section class="category-box">
+      <h2>身に付きまとう数奇な事象（一例）</h2>
+      <p>私自身が何かを意図したわけではないにもかかわらず、人生の節目には常に不思議なタイミングや遭遇が重なってきました。</p>
+      
+      <ul class="episode-list">
+        <li class="episode-item">
+          <strong>1. 受験番号と社員番号のシンクロ</strong>
+          <p>高校受験時の受験番号が、後に進学した学校の出席番号、さらには社会人として入社した会社の社員番号とすべて一致するという奇妙な一致を経験しました。</p>
+        </li>
+        <li class="episode-item">
+          <strong>2. 人生を左右する「すべて同じ日」</strong>
+          <p>前職の入社日、赴任日、帰任日、退職日、そして政情不安で突如延期を余儀なくされた結婚式の日。これら人生の大きな節目の日付が、狙ったわけでもないのにすべて同じ日になりました。</p>
+        </li>
+        <li class="episode-item">
+          <strong>3. タイとの出会い</strong>
+          <p>初めてタイへ駐在員として渡航し、ドンムアン空港に到着したその瞬間（2006年9月19日 0:00）が、まさに軍によるクーデターの発生時刻そのものでした。</p>
+        </li>
+        <li class="episode-item">
+          <strong>4. 旅行先での災害・政変回避</strong>
+          <p>台北、マダガスカル、インドネシアなど、自身が旅行から戻った数日〜数週間後に大地震やクーデター、滞在予定地付近でのテロが発生するなど、スレスレのタイミングで危機を回避し続けています。</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 結びの言葉 -->
+    <section class="special-box">
+      <h2>私について</h2>
+      <p>私は自分自身のことを、ただの普通の人だと思っています。ただ、周囲の環境や偶然からちょっと変わった能力を与えられたみたいだからこそ、それを活かして、疲れ傷ついた精神を癒やしたり、問題解決のステップアップをしたりするプラスへのお手伝いができればと考えています。</p>
+      <p style="margin-top: 10px; font-size: 0.9em; color: #9ca3af;">※より詳しい日常の気づきや不思議な体験談は、ブログやラジオアプリ（Stand.fm）でも日々発信しております。</p>
+    </section>
+  </main>
+
+  <!-- フッターエリア -->
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="disclaimer.html">免責事項</a>
+      <a href="contact.html">お問合せ</a>
+    </div>
+    <div class="copyright">
+      Copyright© <span id="currentYear"></span> Din SpeiL All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- 🛠️ JavaScript -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const mainMenu = document.getElementById('mainMenu');
+
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('open');
+      mainMenu.classList.toggle('open');
+    });
+
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

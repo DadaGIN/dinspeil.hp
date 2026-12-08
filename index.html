@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Din SpeiL - ホームページ</title>
+  <!-- 🎨 別ファイルのCSS（デザイン）をここで読み込みます -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ヘッダーエリア -->
+  <header>
+     <div class="site-title">
+    <img src="GIN mark 369 550-550.png" alt="霊能者GINのアイコン" style="width:85px; height:85px; border-radius:20%; margin-right:15px;">
+    <h1>霊能者GIN(銀)<br/>Din SpeiL</h1>
+     </div>
+    
+    <!-- スマホ用メニューボタン（丸型案内付き） -->
+    <button class="menu-toggle" id="menuToggle">
+      <div class="hamburger-lines">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </button>
+
+    <!-- ナビゲーションメニュー（カプセル型） -->
+    <nav class="main-menu" id="mainMenu">
+      <ul>
+        <li><a href="index.html" class="active">TOP</a></li>
+        <li><a href="about.html">考え / 姿勢</a></li>
+        <li><a href="flow.html">ご相談への流れ</a></li>
+        <li><a href="price.html">料金 / ご相談内容</a></li>
+        <li><a href="contact.html" class="active" target="_blank" rel="noopener noreferrer">お問い合わせ</a></li>      
+     </ul>
+    </nav>
+  </header>
+
+  <!-- メインコンテンツ（各ページの中身） -->
+  <main class="content">
+  
+    <!-- お知らせ（極限スリム版・見出し＆ボタン横並び） -->
+    <section class="news-box">
+      <div class="news-header">
+        <h2 class="news-heading">お知らせ / 更新情報</h2>
+        <a href="ブログ一覧ページのURL" class="news-more-btn">記事一覧へ &rarr;</a>
+      </div>
+      <ul id="blog-feed" class="news-list">
+        <li style="color: #94a3b8; font-size: 13px;">読み込み中...</li>
+      </ul>
+    </section>
+
+
+    <h3>IF you want to know your past life, look into your present condition;<br>if you want to know your future life, look at your present actions.<br><br>
+<strong>今の自分を知りたくばこれまでの歩みを知るべし<br>
+将来の自分を知りたくば今の歩みを知るべし</strong></h3>
+     <!-- 音声でご挨拶 -->
+    <section class="audio-box">
+  <div class="audio-container" style="display: flex; align-items: center;">
+    <!-- タイトルを左側に配置 -->
+    <h3 style="margin-right: 15px;"> 自分の声でご挨拶</h3>
+    
+    <!-- 音声プレイヤー（標準UIは変更不可） -->
+    <audio id="greeting-audio" src="Audio Greeting Only - Complete 1.mp3" controls>
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+   </section>
+   <!-- 初期音量を50%（0.5）に設定するスクリプト -->
+<script>
+  document.getElementById('greeting-audio').volume = 0.8;
+</script>
+    <p>****　再生開始後の音量にご注意ください。丁度良い音量に調整ください。****<br/>
+    ****　AI不正学習対策の為、BGMや環境音、声質を工夫しています。ご了承ください。****<p/><br/>
+<p>人生は迷路であり　意図しない出来事や変化は起き悩みはつきものです。<br/>
+ですが必ず抜け出す糸口はあります。<br/>
+しかし自分では乗り越え解決することができない面もあります。<br/>
+心に余裕がない身体的に辛い自分では解決しきれないそんな状況もあります。<br/>
+人の心は水のように繊細で、汚れることもあれば環境により水面が乱れることもあります。<br/>
+周囲の影響を受けやすいそんな一面もあります。<br/></p>
+<p></p>
+<p>私は、そんなあなたの心を静かに、冷静に、様々な角度で、様々な次元で<br/>
+違った視点であなたの道しるべになることができます。</p><p></p>
+<p>あなたの進むべき道の方向を示すことができます。</p><br/></p>
+<p></p>
+<p>一人で抱え込まず、私との相談をご検討ください。<br/><br/>
+私は霊能者らしくない霊能者という相談役<p></p>それが霊能者GIN（銀）です</p>
+
+  </main>
+
+<main class="content">
+  <h1 style="color: #ffffff; margin-bottom: 10px; font-size: 24px;">プロフィール</h1>
+  <a style="margin-bottom: 15px; font-size: 18px; line-height: 1.5; margin-right:15px;">霊能者GIN（銀）のプロフィールはこちらへ</a>
+  <a href="profile.html" target="_blank" 
+     style="color: #FFFFFF !important; text-decoration: none; font-weight: bold; display: inline-block; padding: 12px 24px; background-color: #6B90A3; border-radius: 8px; transition: all 0.3s ease;"
+     onmouseover="this.style.backgroundColor='#D5E8EF'; this.style.color='#FFFFFF'"
+     onmouseout="this.style.backgroundColor='#6B90A3'; this.style.color='#FFFFFF'">
+    📋 プロフィールを見る →
+  </a>
+
+  </main>
+
+  <!-- フッターエリア -->
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy policy</a>
+      <a href="disclaimer.html">免責事項</a>
+      <a href="contact.html">お問合せ</a>
+    </div>
+    <div class="copyright">
+      Copyright© <span id="currentYear"></span> Din SpeiL All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- 🛠️ JavaScript（スマホメニュー開閉 ＆ コピーライト西暦自動更新） -->
+  <script>
+    // スマホメニュー開閉処理
+    const menuToggle = document.getElementById('menuToggle');
+    const mainMenu = document.getElementById('mainMenu');
+
+    menuToggle.addEventListener('click', () => {
+      menuToggle.classList.toggle('open');
+      mainMenu.classList.toggle('open');
+    });
+
+    // コピーライトの西暦を自動更新
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+  </script>
+  <script>
+  // ▼ ここ（AAAAA）だけをブログの feed.xml の場所に合わせて書き換えてください
+  const feedUrl = 'AAAAA';
+
+  fetch(feedUrl)
+    .then(res => {
+      if (!res.ok) throw new Error('Network response was not ok');
+      return res.text();
+    })
+    .then(str => new window.DOMParser().parseFromString(str, "text/xml"))
+    .then(data => {
+      const items = data.querySelectorAll("entry, item");
+      const list = document.getElementById('blog-feed');
+      list.innerHTML = '';
+
+      if (items.length === 0) {
+        list.innerHTML = '<li style="color: #94a3b8; font-size: 13px;">現在お知らせはありません。</li>';
+        return;
+      }
+
+      Array.from(items).slice(0, 2).forEach(item => {
+        const title = item.querySelector("title").textContent;
+        const linkEl = item.querySelector("link");
+        const link = linkEl.getAttribute("href") || linkEl.textContent;
+        const pubDate = item.querySelector("published, updated, pubDate").textContent;
+
+        const d = new Date(pubDate);
+        const dateStr = `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`;
+
+        const li = document.createElement('li');
+        li.innerHTML = `
+          <span class="news-date">${dateStr}</span>
+          <a class="news-title" href="${link}">${title}</a>
+        `;
+        list.appendChild(li);
+      });
+    })
+    .catch(() => {
+      document.getElementById('blog-feed').innerHTML = '<li style="color: #94a3b8; font-size: 13px;">現在お知らせはありません。</li>';
+    });
+</script>
+
+</body>
+</html>
