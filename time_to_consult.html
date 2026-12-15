@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ご相談時間の目安診断 | 霊能者GIN</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <p class="site-title">
+      <img src="GIN mark 369 550-550.png" alt="霊能者GINのアイコン" style="width:60px; height:60px; border-radius:20%; margin-right:15px;">
+      霊能者GIN
+    </p>
+  </header>
+
+  <main class="content">
+    <h1>ご相談時間の目安診断</h1>
+    <p class="diag-lead">3つの簡単な質問に答えるだけで、概ねどの程度の時間枠が合いそうかをお知らせします。</p>
+
+    <div id="q1" class="diag-step active">
+      <div class="diag-q-badge">QUESTION 1 / 3</div>
+      <div class="diag-q-title">今回、一番お話ししたいテーマはどのような感じですか？</div>
+      <div class="diag-options">
+        <button class="diag-btn-option" onclick="goNext('q2_single')">ピンポイントで「これだけ聞きたい」というテーマが1つある</button>
+        <button class="diag-btn-option" onclick="goNext('q2_deep')">何から話せばいいか分からないほど複雑・じっくり整理したい</button>
+        <button class="diag-btn-option" onclick="goNext('q2_multi')">メインの悩みに加えて、関連することもいくつか相談したい</button>       
+        <button class="diag-btn-option" onclick="goNext('q2_vibe')">なんとなく相談してみようと思った(占いのような軽いノリに近い)</button>
+        <button class="diag-btn-option" onclick="goNext('res_other')">まだ相談すべきかどうかも含めて迷っている</button>
+      </div>
+    </div>
+
+    <div id="q2_single" class="diag-step">
+      <div class="diag-q-badge">QUESTION 2 / 3</div>
+      <div class="diag-q-title">どのような形でのやり取りをご希望ですか？</div>
+      <div class="diag-options">
+        <button class="diag-btn-option" onclick="goNext('q3_short')">対面や通話など、直接声を聞きながら話したい</button>
+        <button class="diag-btn-option" onclick="goNext('res_chat')">文章にまとめて送りたい（メール・LINEチャット希望）</button>
+        <button class="diag-btn-option" onclick="goNext('q3_short')">どちらでもよい（合いそうな方を提案してほしい）</button>
+      </div>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+
+    <div id="q2_multi" class="diag-step">
+      <div class="diag-q-badge">QUESTION 2 / 3</div>
+      <div class="diag-q-title">ご相談内容には、他の人（ご家族・お相手・職場など）のことも関わりますか？</div>
+      <div class="diag-options">
+        <button class="diag-btn-option" onclick="goNext('q3_mid')">自分自身の気持ちや今後の流れを中心に見てほしい</button>
+        <button class="diag-btn-option" onclick="goNext('q3_long')">お相手や家族など、複数人の状況や関係性も視てほしい</button>
+        <button class="diag-btn-option" onclick="goNext('res_chat')">まずは文章で状況を整理してやり取りしたい</button>
+      </div>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+
+    <div id="q2_deep" class="diag-step">
+      <div class="diag-q-badge">QUESTION 2 / 3</div>
+      <div class="diag-q-title">お話しする際、どのようなペースで進めたいですか？</div>
+      <div class="diag-options">
+        <button class="diag-btn-option" onclick="goNext('q3_long')">時間を気にせず、背景からゆっくり話を聞いてほしい</button>
+        <button class="diag-btn-option" onclick="goNext('q3_mid')">要点を整理しながら、ある程度まとめてアドバイスがほしい</button>
+        <button class="diag-btn-option" onclick="goNext('res_other')">話すこと自体に少し緊張や不安がある</button>
+      </div>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+    
+     <div id="q2_vibe" class="diag-step">
+      <div class="diag-q-badge">QUESTION 2 / 3</div>
+      <div class="diag-q-title">大まかにどんなことを聞きたいですか？</div>
+      <div class="diag-options">
+        <button class="diag-btn-option" onclick="goNext('q3_short')">出会いや出産、結婚、健康など</button>
+        <button class="diag-btn-option" onclick="goNext('res_1_to_15')">お仕事の向き不向きなど</button>
+        <button class="diag-btn-option" onclick="goNext('res_other')">こんなことは聞けるのか？聞いてみたい</button>
+      </div>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+
+    <div id="q3_short" class="diag-step">
+      <div class="diag-q-badge">QUESTION 3 / 3</div>
+      <div class="diag-q-title">最後に、当日の時間の過ごし方のイメージに近いものは？</div>
+      <div class="diag-options">
+        <button class="diag-btn-option" onclick="goNext('res_1_to_15')">必要な答えや視えたことをスッキリ受け取りたい</button>
+        <button class="diag-btn-option" onclick="goNext('res_15_to_2')">話を聞きながら、出てきた疑問もその場で深掘りしたい</button>
+        <button class="diag-btn-option" onclick="goNext('res_05_to_1')">単的にサクサク進めたい</button>
+      </div>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+
+    <div id="q3_mid" class="diag-step">
+      <div class="diag-q-badge">QUESTION 3 / 3</div>
+      <div class="diag-q-title">最後に、当日の時間の過ごし方のイメージに近いものは？</div>
+      <div class="diag-options">
+        <button class="diag-btn-option" onclick="goNext('res_1_to_15')">ポイントを絞って、テンポよく相談を進めたい</button>
+        <button class="diag-btn-option" onclick="goNext('res_15_to_2')">焦らず余裕をもって、いくつか質問しながら進めたい</button>
+        <button class="diag-btn-option" onclick="goNext('res_around_2')">過去の経緯や細かい部分も含めて、納得いくまで話したい</button>
+      </div>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+
+    <div id="q3_long" class="diag-step">
+      <div class="diag-q-badge">QUESTION 3 / 3</div>
+      <div class="diag-q-title">最後に、当日の時間の過ごし方のイメージに近いものは？</div>
+      <div class="diag-options">
+        <button class="diag-btn-option" onclick="goNext('res_15_to_2')">まずは全体の流れと大事なポイントを掴みたい</button>
+        <button class="diag-btn-option" onclick="goNext('res_around_2')">時間も心もゆとりを持って、じっくり対話したい</button>
+      </div>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+    
+     <div id="res_05_to_1" class="diag-step diag-result-box">
+      <div class="diag-result-label">あなたに合いそうな時間の目安は…</div>
+      <div class="diag-result-title">30分 〜 1時間くらい</div>
+      <div class="diag-result-desc">
+        様子見や簡単な占いのように端的にお試ししたいあなたは、<strong>30分〜1時間ほど</strong>　を見ておけば十分にお話しできそうです。<br>
+        「30分」で様子をみて　もっと深堀りしたい場合は「1時間」程度対話をする様な形で、<br/>
+        初対面が苦手、怪しさもあり様子を見たいなど心情に合わせて選んでみてください。<br/>
+        ただ時間を短く設定して内容を詰め込まれると話ししきれないのでテーマは２つないし３つ程度でお願い致します。
+      </div>
+      <a href="menu.html" class="diag-btn-cta">料金・お申し込み案内を見る</a>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+
+    <div id="res_1_to_15" class="diag-step diag-result-box">
+      <div class="diag-result-label">あなたに合いそうな時間の目安は…</div>
+      <div class="diag-result-title">1時間 〜 1.5時間くらい</div>
+      <div class="diag-result-desc">
+        テーマがある程度まとまっているため、<strong>1時間〜1.5時間ほど</strong>を見ておけば十分にお話しできそうです。<br>
+        まずは「1時間」でスッキリ終わらせるもよし、少し余裕を持って「1.5時間」にしておくもよし、当日の気分やご予算に合わせて選んでみてください。
+      </div>
+      <a href="menu.html" class="diag-btn-cta">料金・お申し込み案内を見る</a>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+
+    <div id="res_15_to_2" class="diag-step diag-result-box">
+      <div class="diag-result-label">あなたに合いそうな時間の目安は…</div>
+      <div class="diag-result-title">1.5時間 〜 2時間くらい</div>
+      <div class="diag-result-desc">
+        状況を伺いながら霊視を行い、出てきた答えに対してさらに質問を重ねるなら、<strong>1.5時間〜2時間ほど</strong>あると安心です。<br>
+        「時間を気にして話しそびれた…」となりにくい、ほどよいゆとりのある目安です。
+      </div>
+      <a href="menu.html" class="diag-btn-cta">料金・お申し込み案内を見る</a>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+
+    <div id="res_around_2" class="diag-step diag-result-box">
+      <div class="diag-result-label">あなたに合いそうな時間の目安は…</div>
+      <div class="diag-result-title">2時間前後（ゆったり枠）</div>
+      <div class="diag-result-desc">
+        複雑な背景の整理や複数人の関係性など、じっくり腰を据えてお話しするために<strong>2時間くらい</strong>の枠を確保しておくのがおすすめです。<br>
+        時間を気にせずゆっくりお話しいただくことで、ご自身でも気づかなかった本質が見えやすくなります。
+      </div>
+      <a href="menu.html" class="diag-btn-cta">料金・お申し込み案内を見る</a>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+
+    <div id="res_chat" class="diag-step diag-result-box">
+      <div class="diag-result-label">あなたに合いそうな相談スタイルは…</div>
+      <div class="diag-result-title">メール or LINEチャット相談</div>
+      <div class="diag-result-desc">
+        まずはご自身のペースで気持ちを文章にまとめて送れる<strong>メール・LINEチャット相談</strong>が合っていそうです。<br>
+        時間を気にせず思考を整理しながら送れますし、お返事を後から何度も読み返したい方にも向いています。
+      </div>
+      <a href="menu.html" class="diag-btn-cta">メール・LINE相談の詳細を見る</a>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+
+    <div id="res_other" class="diag-step diag-result-box">
+      <div class="diag-result-label">あなたにおすすめの進め方は…</div>
+      <div class="diag-result-title">まずは事前にお問い合わせ（その他）</div>
+      <div class="diag-result-desc">
+        「どの時間枠がいいか今は決めきれない」「通常の相談とは少し違う形を希望している」という場合は、無理に枠を決めなくて大丈夫です。<br>
+        お問い合わせフォームやLINEから、今の状況をざっくりお知らせいただければ最適な形をご提案します。
+      </div>
+      <a href="contact.html" class="diag-btn-cta">まずは気軽に問い合わせる</a>
+      <div class="diag-nav-links">
+        <button class="diag-btn-sub" onclick="goBack()">← 前の質問に戻る</button>
+        <button class="diag-btn-sub" onclick="goReset()">↺ 最初に戻る</button>
+      </div>
+    </div>
+
+    <div class="diag-note">
+      ※この診断はあくまで大まかな目安です。厳密に決める必要はありませんので、「だいたいこれくらいかな」という感覚でお選びください。
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-links">
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="disclaimer.html">免責事項</a>
+      <a href="contact.html">お問合せ</a>
+    </div>
+    <div class="copyright">&copy; 霊能者GIN</div>
+  </footer>
+
+  <script>
+    let stepHistory = ['q1'];
+
+    function showStep(stepId) {
+      const steps = document.querySelectorAll('.diag-step');
+      steps.forEach(step => step.classList.remove('active'));
+
+      const targetStep = document.getElementById(stepId);
+      if (targetStep) {
+        targetStep.classList.add('active');
+      }
+    }
+
+    function goNext(nextId) {
+      stepHistory.push(nextId);
+      showStep(nextId);
+    }
+
+    function goBack() {
+      if (stepHistory.length > 1) {
+        stepHistory.pop();
+        const prevId = stepHistory[stepHistory.length - 1];
+        showStep(prevId);
+      }
+    }
+
+    function goReset() {
+      stepHistory = ['q1'];
+      showStep('q1');
+    }
+  </script>
+
+</body>
+</html>
