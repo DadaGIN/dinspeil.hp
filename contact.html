@@ -5,20 +5,18 @@
   <link rel="icon" href="./GIN 201608A.ico">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>お問合せ - Din SpeiL</title>
-  <!-- 🎨 トップページと同じCSSを読み込みます -->
+  
   <link rel="stylesheet" href="style.css">
-  <!-- 
-    💡 安全性に配慮したお問合せ窓口（LINE・Googleフォーム）を整えるためのスタイルです。
-  -->
+  
   <style>
-    /* ページ全体のダーク化 */
+   
     body {
       background-color: #16181a;
       color: #d1d5db;
     }
     .content h1 {
       color: #ffffff;
-      border-bottom: 2px solid #a0a5aa; /* 静寂なシャドウシルバー */
+      border-bottom: 2px solid #a0a5aa; 
       padding-bottom: 10px;
     }
     .content h2 {
@@ -30,7 +28,7 @@
       color: #9ca3af;
     }
     
-    /* カテゴリ枠 */
+   
     .category-box {
       border: 1px solid #2d3139;
       padding: 20px;
@@ -40,7 +38,7 @@
       box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
     }
 
-    /* アクションエリア（LINE・Googleフォームの配置） */
+   
     .contact-actions {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
@@ -69,7 +67,7 @@
       text-align: left;
     }
 
-    /* 各種ボタンの装飾 */
+  
     .btn-contact {
       display: inline-block;
       width: 80%;
@@ -83,18 +81,18 @@
     .btn-contact:hover {
       opacity: 0.8;
     }
-    /* LINEカラー（トーンに馴染むようやや落ち着いた緑に） */
+    
     .btn-line {
       background-color: #06c755;
       color: #ffffff;
     }
-    /* Googleフォーム用（シャドウシルバー） */
+   
     .btn-gform {
       background-color: #a0a5aa;
       color: #16181a;
     }
 
-    /* メールアドレス・テンプレートコピーエリア */
+   
     .email-section {
       background-color: #16181a;
       border-left: 3px solid #a0a5aa;
@@ -132,7 +130,7 @@
       color: #a0a5aa;
     }
 
-    /* 注意書き枠 */
+   
     .special-box {
       border: 1px solid #2d3139;
       padding: 20px;
@@ -146,14 +144,14 @@
 </head>
 <body>
 
-  <!-- ヘッダーエリア -->
+  
   <header>
       <div class="site-title">
     <img src="GIN mark 369 550-550.png" alt="霊能者GINのアイコン" style="width:85px; height:85px; border-radius:20%; margin-right:15px;">
     <h1>霊能者GIN(銀)<br/>Din SpeiL</h1>
      </div>
     
-    <!-- スマホ用メニューボタン -->
+    
     <button class="menu-toggle" id="menuToggle">
       <div class="hamburger-lines">
         <span></span>
@@ -162,7 +160,7 @@
       </div>
     </button>
 
-    <!-- ナビゲーションメニュー -->
+    
     <nav class="main-menu" id="mainMenu">
       <ul>
         <li><a href="index.html">TOP</a></li>
@@ -174,12 +172,12 @@
     </nav>
   </header>
 
-  <!-- メインコンテンツ -->
+  
   <main class="content">
     <h1>お問い合わせ / ご予約</h1>
     <p class="lead-text">分からない事、不明確な点などについてこちらからお問い合わせください。<br/>またご予約についても　こちらから受け付けております。</p>
     
-    <!-- お問合せ窓口（LINE & Googleフォーム） -->
+    
     <section class="category-box">
       <h2>選べる2つのお問い合わせ方法</h2>
       <p>セキュリティと個人情報保護を考慮し、外部の安全なシステム（LINEおよびGoogleフォーム）を採用しております。（公式LINEは現在準備中です）</p>
@@ -192,18 +190,9 @@
          今後もブレずに邁進したいと思います。今少しお待ちください。<br/>
          公開はお知らせにて告知いたします。<br/></p> 
         </div>
-        <!-- LINE友だち追加カード 
-        <div class="action-card">
-          <h3>LINE公式アカウント</h3>
-          <p>公式LINEで、よりスムーズな情報確認とお問い合わせが可能です。<br/>
-多くの方が利用されているLINEから、手軽にお問い合わせや確認、ご予約が行えます。画面下のメニューから直接アクセスできるほか、各種SNSやラジオの配信情報もまとめてチェック可能です。
-プライバシーに配慮した安心のチャット環境です。どうぞご利用ください。
-</p>
-          <!-- 💡 hrefの「#」をご自身のLINE友だち追加URL（https://line.me... 等）に書き換えてください 
-          <a href="#" target="_blank" class="btn-contact btn-line">LINEで友だち追加</a>
-        </div> -->
+        
 
-        <!-- Googleフォームカード -->
+        
         <div class="action-card">
           <h3>Googleお問合せフォーム</h3>
           <p>WEB上から必要事項を入力して送信する形式です。<br/>
@@ -214,7 +203,7 @@ Googleの安全なセキュリティを介して送信され、ご記入内容�
       </div>
     </section>
 
-    <!-- 直接のご連絡（トラブルシューティング） -->
+    
     <section class="category-box">
       <h2>返信メールが届かない場合・直接のご連絡</h2>
       <p>通常、3〜5日以内（週末・祝日を除く）に何らかのご返答をいたします。<br/>もし期日を過ぎても返信がない場合は、お手数ですが以下のメールアドレスまで直接ご連絡ください。</p>
@@ -228,24 +217,24 @@ Googleの安全なセキュリティを介して送信され、ご記入内容�
 <div id="mail-area" style="margin-top: 10px; font-weight: bold; color: #ffffff;"></div>
 
 <script>
-// ページが開かれた時刻を記録する
+
 const pageLoadedTime = Date.now();
 
 function showMail() {
   const area = document.getElementById("mail-area");
 
-  // ページを開いてから2秒（5000ミリ秒）経過していない場合は表示しない
+ 
   if (Date.now() - pageLoadedTime < 6000) {
     area.textContent = "準備中です。5秒ほど待ってからもう一度押してください。";
     return;
   }
 
-  // ご自身のGmailのIDに書き換えてください（+web はそのまま残します）
+  
   const user = "din.speil+hp.contact"; 
   const domain = "gmail.com";
   const address = user + "@" + domain;
 
-  // 1行目にメールアドレス、改行して2行目に「コピー」 or 「このままメールを起動」を表示
+  
   area.innerHTML = 
     '<div style="color: #ffffff; font-weight: bold; user-select: all; margin-bottom: 8px;">' + address + '</div>' +
     '<div>' +
@@ -269,7 +258,7 @@ function copyMail(text, btn) {
         <p style="margin-top: 20px;"><strong>■ 直接メール時の必要項目（テンプレート）</strong></p>
         <p class="notice-text">※以下をクリックすると枠内の文章がコピーされます。メール本文に貼り付けてご使用ください。</p>
         
-        <!-- コピー可能なテンプレートエリア -->
+        
         <div class="copy-area" id="copyTemplate">【お名前】
 【電話番号】
 【お問い合わせ内容】
@@ -280,7 +269,7 @@ function copyMail(text, btn) {
       </div>
     </section>
 
-    <!-- 返信トラブルに関する注意書き -->
+    
     <section class="special-box">
       <p><strong>【返信が届かない時のチェックリスト】</strong></p>
       <p style="margin-top: 10px; font-size: 0.95em; line-height: 1.6;">
@@ -290,7 +279,7 @@ function copyMail(text, btn) {
     </section>
   </main>
 
-  <!-- フッターエリア -->
+  
   <footer>
     <div class="footer-links">
       <a href="privacy.html">Privacy policy</a>
@@ -302,9 +291,9 @@ function copyMail(text, btn) {
     </div>
   </footer>
 
-  <!-- 🛠️ JavaScript -->
+  
   <script>
-    // メニュー開閉用
+   
     const menuToggle = document.getElementById('menuToggle');
     const mainMenu = document.getElementById('mainMenu');
     menuToggle.addEventListener('click', () => {
@@ -312,7 +301,7 @@ function copyMail(text, btn) {
       mainMenu.classList.toggle('open');
     });
 
-    // コピー機能の実装
+    
     const copyTemplate = document.getElementById('copyTemplate');
     copyTemplate.addEventListener('click', () => {
       navigator.clipboard.writeText(copyTemplate.innerText).then(() => {
@@ -322,7 +311,7 @@ function copyMail(text, btn) {
       });
     });
 
-    // 今年の西暦を反映
+  
     document.getElementById('currentYear').textContent = new Date().getFullYear();
   </script>
 </body>

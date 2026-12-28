@@ -1,24 +1,24 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <!-- ICOファイルを使う場合 -->
+  
   <link rel="icon" href="./GIN 201608A.ico">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Din SpeiL - ホームページ</title>
-  <!-- 🎨 別ファイルのCSS（デザイン）をここで読み込みます -->
+  
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- ヘッダーエリア -->
+  
   <header>
      <div class="site-title">
     <img src="GIN mark 369 550-550.png" alt="霊能者GINのアイコン" style="width:85px; height:85px; border-radius:20%; margin-right:15px;">
     <h1>霊能者GIN(銀)<br/>Din SpeiL</h1>
      </div>
     
-    <!-- スマホ用メニューボタン（丸型案内付き） -->
+    
     <button class="menu-toggle" id="menuToggle">
       <div class="hamburger-lines">
         <span></span>
@@ -27,7 +27,7 @@
       </div>
     </button>
 
-    <!-- ナビゲーションメニュー（カプセル型） -->
+    
     <nav class="main-menu" id="mainMenu">
       <ul>
         <li><a href="index.html" class="active">TOP</a></li>
@@ -39,10 +39,10 @@
     </nav>
   </header>
 
-  <!-- メインコンテンツ（各ページの中身） -->
+  
   <main class="content">
   
-    <!-- お知らせ（極限スリム版・見出し＆ボタン横並び） -->
+    
     <section class="news-box">
       <div class="news-header">
         <h2 class="news-heading">お知らせ / 更新情報</h2>
@@ -57,19 +57,19 @@
     <h3>IF you want to know your past life, look into your present condition;<br>if you want to know your future life, look at your present actions.<br><br>
 <strong>今の自分を知りたくばこれまでの歩みを知るべし<br>
 将来の自分を知りたくば今の歩みを知るべし</strong></h3>
-     <!-- 音声でご挨拶 -->
+     
     <section class="audio-box">
   <div class="audio-container" style="display: flex; align-items: center;">
-    <!-- タイトルを左側に配置 -->
+    
     <h3 style="margin-right: 15px;"> 自分の声でご挨拶</h3>
     
-    <!-- 音声プレイヤー（標準UIは変更不可） -->
+    
     <audio id="greeting-audio" src="Audio Greeting Only - Complete 1.mp3" controls>
       Your browser does not support the audio element.
     </audio>
   </div>
    </section>
-   <!-- 初期音量を50%（0.5）に設定するスクリプト -->
+   
 <script>
   document.getElementById('greeting-audio').volume = 0.8;
 </script>
@@ -103,7 +103,7 @@
 
   </main>
 
-  <!-- フッターエリア -->
+  
   <footer>
     <div class="footer-links">
       <a href="privacy.html">Privacy policy</a>
@@ -115,9 +115,9 @@
     </div>
   </footer>
 
-  <!-- 🛠️ JavaScript（スマホメニュー開閉 ＆ コピーライト西暦自動更新） -->
+  
   <script>
-    // スマホメニュー開閉処理
+    
     const menuToggle = document.getElementById('menuToggle');
     const mainMenu = document.getElementById('mainMenu');
 
@@ -126,11 +126,11 @@
       mainMenu.classList.toggle('open');
     });
 
-    // コピーライトの西暦を自動更新
+    
     document.getElementById('currentYear').textContent = new Date().getFullYear();
   </script>
   <script>
-  // ▼ ここ（AAAAA）だけをブログの feed.xml の場所に合わせて書き換えてください
+  
   const feedUrl = 'https://dadagin.github.io/ginbkk-blog/feed.xml';
 
   fetch(feedUrl)
